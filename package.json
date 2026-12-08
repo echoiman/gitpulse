@@ -1,0 +1,33 @@
+{
+  "name": "gitpulse",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency CLI tool for instant Git repository analytics, commit heatmaps, and code hotspots",
+  "bin": {
+    "gitpulse": "./bin/gitpulse.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/gitpulse.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/echoiman/gitpulse.git"
+  },
+  "homepage": "https://github.com/echoiman/gitpulse#readme",
+  "bugs": {
+    "url": "https://github.com/echoiman/gitpulse/issues"
+  },
+  "keywords": [
+    "git",
+    "cli",
+    "analytics",
+    "metrics",
+    "repository",
+    "open-source"
+  ]
+}
